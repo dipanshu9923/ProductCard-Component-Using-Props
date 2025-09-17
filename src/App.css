@@ -1,0 +1,102 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: #f7f8fc;
+  color: #333;
+}
+
+.app {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.store-title {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.cart-info {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.card-price {
+  color: #555;
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.card-stock {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+.stock-yes {
+  color: #28a745;
+}
+
+.stock-no {
+  color: #d9534f;
+}
+
+.card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+}
+
+.toggle {
+  background: #ffc107;
+  color: #222;
+}
+
+.cart {
+  background: #007bff;
+  color: white;
+}
+
+.cart:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
